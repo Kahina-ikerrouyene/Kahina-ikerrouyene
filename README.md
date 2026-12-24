@@ -41,8 +41,6 @@ Je m'intéresse particulièrement à l'**IA générative**, aux **LLM**, aux arc
 
 ---
 
----
-
 
 ## 🚀 Mes projets
 
