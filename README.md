@@ -4,20 +4,22 @@
 
 ### Ingénieure IA & Data
 
-**Artificial Intelligence • Data Science • Software Engineering**
+Intelligence Artificielle • Data Science • Développement • Automatisation
+
+<br>
 
 🎓 Future diplômée d'un Master 2, spécialisée en Intelligence Artificielle  
 **Centrale Lille & Université de Lille — Promotion 2027**
 
 <br>
 
-![CDI](https://img.shields.io/badge/Recherche_CDI-Septembre_2027-0891B2?style=for-the-badge)
-![Location](https://img.shields.io/badge/Mobilité-France-0F766E?style=for-the-badge)
+🎯 **À la recherche d'un CDI à partir de septembre 2027**
+
+📍 France · Mobilité nationale
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kahina-ikerrouyene/)
-[![Gmail](https://img.shields.io/badge/Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikerrouyene.kahina@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/kahina-ikerrouyene/) · [Me contacter](mailto:ikerrouyene.kahina@gmail.com)
 
 </div>
 
