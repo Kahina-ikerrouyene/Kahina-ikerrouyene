@@ -20,13 +20,9 @@ Intelligence Artificielle • Data Science • Développement • Automatisation
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kahina-ikerrouyene/">
-    <img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
- 
-  <a href="mailto:ikerrouyene.kahina@gmail.com">
-    <img src="https://img.shields.io/badge/Me_contacter-1E3A5F?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/kahina-ikerrouyene/"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;
+  <a href="mailto:ikerrouyene.kahina@gmail.com"><img src="https://img.shields.io/badge/Me_contacter-1E3A5F?style=for-the-badge&logo=gmail&logoColor=white" alt="Me contacter"/></a>
 </p>
 
 </div>
