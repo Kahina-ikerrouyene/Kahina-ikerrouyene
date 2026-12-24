@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3460,100:06B6D4&height=200&section=header&text=Kahina%20IKERROUYENE&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Artificial%20Intelligence%20%26%20Data%20Engineering&descAlignY=58&descSize=18" width="100%"/>
+<h1 align="center">Kahina IKERROUYENE</h1>
+
+<h3 align="center">Ingénieure IA & Data</h3>
 
 ### 👋 Bienvenue dans mon univers !
 
