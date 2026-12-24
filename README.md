@@ -35,11 +35,11 @@ Ingénieure en informatique avec près de trois ans d'expérience en systèmes d
 
 Ce que j'aime ? Partir d'une problématique métier, explorer les données, expérimenter différentes approches et donner vie à une application.
 
-Mon parcours associe développement logiciel, analyse de données, automatisation et conception de modèles d'intelligence artificielle.
+De l'automatisation de processus métiers au développement de modèles de Deep Learning, mon parcours m'a permis de développer une double compétence en **ingénierie logicielle et intelligence artificielle**.
 
-Je m'intéresse particulièrement aux nouvelles applications de l'IA générative, aux architectures RAG et aux systèmes multi-agents.
+Je m'intéresse particulièrement à l'**IA générative**, aux **LLM**, aux architectures **RAG** et aux **systèmes multi-agents**, ainsi qu'à leur intégration dans les applications métiers.
 
-> 🎯 **Mon objectif :** rejoindre une équipe en CDI dès septembre 2027 pour travailler sur des projets en IA, Data, développement logiciel ou automatisation.
+---
 
 ---
 
