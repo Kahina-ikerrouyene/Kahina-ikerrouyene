@@ -246,9 +246,7 @@ Conception en équipe d'un système multi-agents dédié à l'automatisation de 
 
 ## 🌍 Au-delà du code
 
-Quand je ne suis pas en train d'entraîner un modèle, de déboguer du code ou de tester une nouvelle technologie, vous me trouverez probablement à la salle de sport ou en randonnée.
-
-🏋️‍♀️ Musculation · 🥾 Randonnée · 💡 Curiosité technologique
+Quand je ne suis pas en train d'entraîner un modèle, de déboguer du code ou d'explorer une nouvelle technologie, vous me trouverez probablement à la salle de sport ou en randonnée. 🏋️‍♀️ 🥾
 
 ---
 
@@ -258,13 +256,15 @@ Une opportunité professionnelle, un projet ou simplement l'envie d'échanger au
 
 Je serais ravie d'en discuter !
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kahina-ikerrouyene/)
-[![Gmail](https://img.shields.io/badge/Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikerrouyene.kahina@gmail.com)
-
 <br>
 
-**Merci pour votre visite ! 👋**
+<p align="center">
+  <a href="https://www.linkedin.com/in/kahina-ikerrouyene/"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;
+  <a href="mailto:ikerrouyene.kahina@gmail.com"><img src="https://img.shields.io/badge/Me_contacter-1E3A5F?style=for-the-badge&logo=gmail&logoColor=white" alt="Me contacter"/></a>
+</p>
 
+<p align="center">
+  <strong>Merci pour votre visite ! 👋</strong>
+</p>
 </div>
