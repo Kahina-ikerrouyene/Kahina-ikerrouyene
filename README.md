@@ -4,14 +4,17 @@
 
 ### Ingénieure IA & Data
 
+**Artificial Intelligence • Data Science • Software Engineering**
+
 🎓 Future diplômée d'un Master 2, spécialisée en Intelligence Artificielle  
 **Centrale Lille & Université de Lille — Promotion 2027**
 
-🎯 **À la recherche d'un CDI à partir de septembre 2027**
+<br>
 
-📍 France · Mobilité nationale
+![CDI](https://img.shields.io/badge/Recherche_CDI-Septembre_2027-0891B2?style=for-the-badge)
+![Location](https://img.shields.io/badge/Mobilité-France-0F766E?style=for-the-badge)
 
-**Intelligence Artificielle • Data Science • Développement • Automatisation**
+<br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kahina-ikerrouyene/)
 [![Gmail](https://img.shields.io/badge/Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikerrouyene.kahina@gmail.com)
@@ -24,73 +27,137 @@
 
 Ingénieure en informatique avec près de trois ans d'expérience en systèmes d'information, je me spécialise aujourd'hui en intelligence artificielle et en science des données.
 
-Ce qui me passionne ? Comprendre les données, expérimenter de nouvelles approches et développer des applications qui répondent à des besoins concrets.
+Ce que j'aime ? Partir d'une problématique métier, explorer les données, expérimenter différentes approches et donner vie à une application.
 
-Mon parcours m'a permis de travailler sur des problématiques variées, allant de l'automatisation de processus métiers et du développement logiciel au Deep Learning appliqué à l'imagerie médicale.
+Mon parcours associe développement logiciel, analyse de données, automatisation et conception de modèles d'intelligence artificielle.
 
-Aujourd'hui, je m'intéresse particulièrement à l'IA générative, aux modèles de langage (LLM), aux architectures RAG et aux systèmes multi-agents.
+Je m'intéresse particulièrement aux nouvelles applications de l'IA générative, aux architectures RAG et aux systèmes multi-agents.
+
+> 🎯 **Mon objectif :** rejoindre une équipe en CDI dès septembre 2027 pour travailler sur des projets en IA, Data, développement logiciel ou automatisation.
 
 ---
 
 ## 🚀 Mes projets
 
-### 👁️ [TriRetina — Deep Learning & Computer Vision](https://github.com/Kahina-ikerrouyene/TriRetina)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Comment détecter plusieurs pathologies oculaires à partir d'une seule image ?**
+<h3 align="center">🤖 Assistant IA documentaire</h3>
 
-Développement d'une application d'aide au dépistage de la rétinopathie diabétique, du glaucome et de la DMLA à partir d'images du fond d'œil.
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square">
+<img src="https://img.shields.io/badge/LLM-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square">
+</p>
 
-- Préparation et traitement des images médicales
-- Classification multi-label
-- Entraînement et comparaison de plusieurs architectures de Deep Learning
-- Évaluation des performances des modèles
-- Développement d'une application interactive avec génération de rapports PDF
+<h4>Dialoguer avec ses documents grâce à l'IA</h4>
 
-**Technologies**
+Développement d'un assistant conversationnel permettant d'interroger une base documentaire en langage naturel.
 
-`Python` `TensorFlow` `Keras` `OpenCV` `Streamlit` `Deep Learning`
+<ul>
+<li>Recherche sémantique</li>
+<li>Embeddings et indexation vectorielle</li>
+<li>Génération de réponses contextualisées</li>
+</ul>
 
-[🔗 Découvrir le projet](https://github.com/Kahina-ikerrouyene/TriRetina)
+<p>
+<code>Python</code>
+<code>LangChain</code>
+<code>FAISS</code>
+<code>NLP</code>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/Kahina-ikerrouyene/chatbot-rag-nlp">
+<img src="https://img.shields.io/badge/Découvrir_le_projet-7C3AED?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
 
-### 🤖 [Assistant conversationnel — RAG & LLM](https://github.com/Kahina-ikerrouyene/chatbot-rag-nlp)
+</td>
 
-**Comment permettre à un utilisateur d'interroger ses documents en langage naturel ?**
+<td width="50%" valign="top">
 
-Développement d'un assistant conversationnel basé sur une architecture RAG (Retrieval-Augmented Generation), combinant recherche d'information et intelligence artificielle générative.
+<h3 align="center">👁️ TriRetina</h3>
 
-- Extraction et préparation des données textuelles
-- Découpage des documents et génération d'embeddings
-- Indexation vectorielle et recherche sémantique
-- Intégration de modèles de langage
-- Génération de réponses contextualisées
+<p align="center">
+<img src="https://img.shields.io/badge/Deep_Learning-2563EB?style=flat-square">
+<img src="https://img.shields.io/badge/Computer_Vision-0891B2?style=flat-square">
+</p>
 
-**Technologies**
+<h4>Trois pathologies, une seule image rétinienne</h4>
 
-`Python` `LangChain` `FAISS` `LLM` `RAG` `NLP`
+Développement d'une application d'aide au dépistage de la rétinopathie diabétique, du glaucome et de la DMLA.
 
-[🔗 Découvrir le projet](https://github.com/Kahina-ikerrouyene/chatbot-rag-nlp)
+<ul>
+<li>Classification multi-label</li>
+<li>Comparaison de modèles de Deep Learning</li>
+<li>Application interactive et rapports PDF</li>
+</ul>
 
----
+<p>
+<code>Python</code>
+<code>TensorFlow</code>
+<code>OpenCV</code>
+<code>Streamlit</code>
+</p>
 
-### 📈 [M4 Forecasting — Data Science & Séries temporelles](https://github.com/Kahina-ikerrouyene/M4-TimeSeries-Forecasting)
+<p align="center">
+<a href="https://github.com/Kahina-ikerrouyene/TriRetina">
+<img src="https://img.shields.io/badge/Découvrir_le_projet-2563EB?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
 
-**Les modèles de Deep Learning sont-ils toujours plus performants que les méthodes statistiques classiques ?**
+</td>
+</tr>
 
-Étude comparative de sept modèles de prévision sur les séries temporelles trimestrielles du challenge M4.
+<tr>
+<td colspan="2" valign="top">
 
-- Analyse exploratoire et préparation des données
-- Modèles statistiques : ARIMA, SARIMA
-- Machine Learning : Random Forest, Gradient Boosting
-- Deep Learning : MLP, LSTM, Transformer
-- Évaluation et comparaison des performances prédictives
+<h3 align="center">📈 M4 Forecasting — Prévision de séries temporelles</h3>
 
-**Technologies**
+<p align="center">
+<img src="https://img.shields.io/badge/Data_Science-059669?style=flat-square">
+<img src="https://img.shields.io/badge/Machine_Learning-0D9488?style=flat-square">
+<img src="https://img.shields.io/badge/Time_Series-0891B2?style=flat-square">
+</p>
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `Time Series` `Deep Learning`
+<h4 align="center">Quel modèle choisir pour anticiper l'évolution d'une série temporelle ?</h4>
 
-[🔗 Découvrir le projet](https://github.com/Kahina-ikerrouyene/M4-TimeSeries-Forecasting)
+<p align="center">
+Étude comparative de sept modèles de prévision sur les données trimestrielles du challenge M4, avec analyse des performances de différentes familles d'algorithmes.
+</p>
+
+<table align="center">
+<tr>
+<th>Statistiques</th>
+<th>Machine Learning</th>
+<th>Deep Learning</th>
+</tr>
+<tr>
+<td align="center">ARIMA<br>SARIMA</td>
+<td align="center">Random Forest<br>Gradient Boosting</td>
+<td align="center">MLP<br>LSTM<br>Transformer</td>
+</tr>
+</table>
+
+<p align="center">
+<code>Python</code>
+<code>Pandas</code>
+<code>NumPy</code>
+<code>Scikit-learn</code>
+<code>Forecasting</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/Kahina-ikerrouyene/M4-TimeSeries-Forecasting">
+<img src="https://img.shields.io/badge/Découvrir_le_projet-059669?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -137,9 +204,9 @@ Développement d'un assistant conversationnel basé sur une architecture RAG (Re
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
 
-### ⚙️ Développement & Environnement
+### ⚙️ Développement & Outils
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -153,7 +220,9 @@ Développement d'un assistant conversationnel basé sur une architecture RAG (Re
 
 ## 🌍 Au-delà du code
 
-Quand je ne suis pas en train d'entraîner un modèle, de déboguer du code ou d'explorer de nouvelles technologies, vous me trouverez probablement à la salle de sport ou en randonnée. 🏋️‍♀️ 🥾
+Quand je ne suis pas en train d'entraîner un modèle, de déboguer du code ou de tester une nouvelle technologie, vous me trouverez probablement à la salle de sport ou en randonnée.
+
+🏋️‍♀️ Musculation · 🥾 Randonnée · 💡 Curiosité technologique
 
 ---
 
