@@ -185,62 +185,62 @@ Conception en équipe d'un système multi-agents dédié à l'automatisation de 
 
 
 
----
-
 ## 🛠️ Ma boîte à outils
 
-### 💻 Langages de programmation
+#### Langages de programmation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=FFD43B)
+![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![Java](https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=F97316)
+![C++](https://img.shields.io/badge/C++-1E293B?style=for-the-badge&logo=cplusplus&logoColor=60A5FA)
+![Kotlin](https://img.shields.io/badge/Kotlin-1E293B?style=for-the-badge&logo=kotlin&logoColor=A78BFA)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
-### 🧠 Machine Learning & Deep Learning
+#### Machine Learning & Deep Learning
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1E293B?style=for-the-badge&logo=tensorflow&logoColor=FF8C00)
+![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=for-the-badge&logo=pytorch&logoColor=FF6545)
+![Keras](https://img.shields.io/badge/Keras-1E293B?style=for-the-badge&logo=keras&logoColor=FF5252)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![OpenCV](https://img.shields.io/badge/OpenCV-1E293B?style=for-the-badge&logo=opencv&logoColor=A78BFA)
 
-### 🤖 IA Générative & Systèmes multi-agents
+#### IA Générative & Systèmes multi-agents
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM-7C3AED?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-EF4444?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-18181B?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=5EEAD4)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-1E293B?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![RAG](https://img.shields.io/badge/RAG-1E293B?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-1E293B?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge&logo=meta&logoColor=60A5FA)
+![CrewAI](https://img.shields.io/badge/CrewAI-1E293B?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-1E293B?style=for-the-badge)
 
-### 📊 Data Science & Business Intelligence
+#### Data Science & Business Intelligence
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![VBA](https://img.shields.io/badge/VBA-107C41?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=C4B5FD)
+![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=60A5FA)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1E293B?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-1E293B?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-1E293B?style=for-the-badge)
+![VBA](https://img.shields.io/badge/VBA-1E293B?style=for-the-badge)
 
-### 🗄️ Bases de données
+#### Bases de données
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![Oracle](https://img.shields.io/badge/Oracle-1E293B?style=for-the-badge)
 
-### ⚙️ Développement & Outils
+#### Développement & Outils
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&logo=fastapi&logoColor=2DD4BF)
+![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FF6666)
+![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F97316)
+![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Jupyter](https://img.shields.io/badge/Jupyter-1E293B?style=for-the-badge&logo=jupyter&logoColor=F97316)
+![Google Colab](https://img.shields.io/badge/Google_Colab-1E293B?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
+
+---
 
 ---
 
