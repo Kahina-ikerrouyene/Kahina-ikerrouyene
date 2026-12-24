@@ -151,9 +151,7 @@ Développement d'une application d'aide au dépistage de la rétinopathie diabé
 <h3 align="center">🧩 Système multi-agents</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Agentic_AI-164E63?style=flat-square">
-<img src="https://img.shields.io/badge/CrewAI-164E63?style=flat-square">
-<img src="https://img.shields.io/badge/MCP-164E63?style=flat-square">
+<a href="https://github.com/Kahina-ikerrouyene/Multi-Agent-AI-Vaccination"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
 </p>
 
 <h4>Faire collaborer des agents intelligents</h4>
