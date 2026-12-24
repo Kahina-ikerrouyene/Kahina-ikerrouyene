@@ -146,12 +146,15 @@ Développement d'une application d'aide au dépistage de la rétinopathie diabé
 
 </td>
 
+
 <td width="50%" valign="top">
 
-<h3 align="center">🧩 Système multi-agents</h3>
+<h3 align="center">🧩 Vacci'Assist — Système multi-agents</h3>
 
 <p align="center">
-<a href="https://github.com/Kahina-ikerrouyene/Multi-Agent-AI-Vaccination"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
+<img src="https://img.shields.io/badge/Agentic_AI-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/CrewAI-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/MCP-164E63?style=flat-square">
 </p>
 
 <h4>Faire collaborer des agents intelligents</h4>
@@ -172,7 +175,7 @@ Conception en équipe d'un système multi-agents dédié à l'automatisation de 
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Projet_universitaire-1E3A5F?style=for-the-badge&logo=academia&logoColor=white" alt="Projet universitaire">
+<a href="https://github.com/Kahina-ikerrouyene/Multi-Agent-AI-Vaccination"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
 </p>
 
 </td>
