@@ -43,6 +43,7 @@ Je m'intéresse particulièrement à l'**IA générative**, aux **LLM**, aux arc
 
 ---
 
+
 ## 🚀 Mes projets
 
 <table>
@@ -52,18 +53,18 @@ Je m'intéresse particulièrement à l'**IA générative**, aux **LLM**, aux arc
 <h3 align="center">🤖 Assistant IA documentaire</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square">
-<img src="https://img.shields.io/badge/LLM-6366F1?style=flat-square">
-<img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square">
+<img src="https://img.shields.io/badge/Generative_AI-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/LLM-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/RAG-164E63?style=flat-square">
 </p>
 
 <h4>Dialoguer avec ses documents grâce à l'IA</h4>
 
-Développement d'un assistant conversationnel permettant d'interroger une base documentaire en langage naturel.
+Conception d'un assistant conversationnel capable d'exploiter une base documentaire pour répondre aux questions des utilisateurs en langage naturel.
 
 <ul>
-<li>Recherche sémantique</li>
-<li>Embeddings et indexation vectorielle</li>
+<li>Recherche sémantique et embeddings</li>
+<li>Indexation vectorielle avec FAISS</li>
 <li>Génération de réponses contextualisées</li>
 </ul>
 
@@ -75,9 +76,7 @@ Développement d'un assistant conversationnel permettant d'interroger une base d
 </p>
 
 <p align="center">
-<a href="https://github.com/Kahina-ikerrouyene/chatbot-rag-nlp">
-<img src="https://img.shields.io/badge/Découvrir_le_projet-7C3AED?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<a href="https://github.com/Kahina-ikerrouyene/chatbot-rag-nlp"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
 </p>
 
 </td>
@@ -87,18 +86,18 @@ Développement d'un assistant conversationnel permettant d'interroger une base d
 <h3 align="center">👁️ TriRetina</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Deep_Learning-2563EB?style=flat-square">
-<img src="https://img.shields.io/badge/Computer_Vision-0891B2?style=flat-square">
+<img src="https://img.shields.io/badge/Deep_Learning-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/Computer_Vision-164E63?style=flat-square">
 </p>
 
 <h4>Trois pathologies, une seule image rétinienne</h4>
 
-Développement d'une application d'aide au dépistage de la rétinopathie diabétique, du glaucome et de la DMLA.
+Développement d'une application d'aide au dépistage de la rétinopathie diabétique, du glaucome et de la DMLA à partir d'images du fond d'œil.
 
 <ul>
 <li>Classification multi-label</li>
-<li>Comparaison de modèles de Deep Learning</li>
-<li>Application interactive et rapports PDF</li>
+<li>Comparaison d'architectures de Deep Learning</li>
+<li>Application interactive et génération de PDF</li>
 </ul>
 
 <p>
@@ -109,61 +108,84 @@ Développement d'une application d'aide au dépistage de la rétinopathie diabé
 </p>
 
 <p align="center">
-<a href="https://github.com/Kahina-ikerrouyene/TriRetina">
-<img src="https://img.shields.io/badge/Découvrir_le_projet-2563EB?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<a href="https://github.com/Kahina-ikerrouyene/TriRetina"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
 </p>
 
 </td>
 </tr>
 
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-<h3 align="center">📈 M4 Forecasting — Prévision de séries temporelles</h3>
+<h3 align="center">📈 M4 Forecasting</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Data_Science-059669?style=flat-square">
-<img src="https://img.shields.io/badge/Machine_Learning-0D9488?style=flat-square">
-<img src="https://img.shields.io/badge/Time_Series-0891B2?style=flat-square">
+<img src="https://img.shields.io/badge/Data_Science-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/Machine_Learning-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/Time_Series-164E63?style=flat-square">
 </p>
 
-<h4 align="center">Quel modèle choisir pour anticiper l'évolution d'une série temporelle ?</h4>
+<h4>Anticiper l'évolution des séries temporelles</h4>
 
-<p align="center">
-Étude comparative de sept modèles de prévision sur les données trimestrielles du challenge M4, avec analyse des performances de différentes familles d'algorithmes.
-</p>
+Étude comparative de sept modèles de prévision sur les données du challenge M4 afin d'évaluer différentes approches de modélisation prédictive.
 
-<table align="center">
-<tr>
-<th>Statistiques</th>
-<th>Machine Learning</th>
-<th>Deep Learning</th>
-</tr>
-<tr>
-<td align="center">ARIMA<br>SARIMA</td>
-<td align="center">Random Forest<br>Gradient Boosting</td>
-<td align="center">MLP<br>LSTM<br>Transformer</td>
-</tr>
-</table>
+<ul>
+<li>Statistiques : ARIMA, SARIMA</li>
+<li>Machine Learning : Random Forest, Gradient Boosting</li>
+<li>Deep Learning : MLP, LSTM, Transformer</li>
+</ul>
 
-<p align="center">
+<p>
 <code>Python</code>
 <code>Pandas</code>
 <code>NumPy</code>
 <code>Scikit-learn</code>
-<code>Forecasting</code>
 </p>
 
 <p align="center">
-<a href="https://github.com/Kahina-ikerrouyene/M4-TimeSeries-Forecasting">
-<img src="https://img.shields.io/badge/Découvrir_le_projet-059669?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<a href="https://github.com/Kahina-ikerrouyene/M4-TimeSeries-Forecasting"><img src="https://img.shields.io/badge/Découvrir_le_projet-1E3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Découvrir le projet"></a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🧩 Système multi-agents</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Agentic_AI-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/CrewAI-164E63?style=flat-square">
+<img src="https://img.shields.io/badge/MCP-164E63?style=flat-square">
+</p>
+
+<h4>Faire collaborer des agents intelligents</h4>
+
+Conception en équipe d'un système multi-agents dédié à l'automatisation de la vérification des critères d'éligibilité à la vaccination.
+
+<ul>
+<li>Orchestration d'agents avec CrewAI</li>
+<li>Intégration d'outils via le protocole MCP</li>
+<li>Gestion des règles métier et de la confidentialité</li>
+</ul>
+
+<p>
+<code>Python</code>
+<code>CrewAI</code>
+<code>MCP</code>
+<code>LLM</code>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Projet_universitaire-1E3A5F?style=for-the-badge&logo=academia&logoColor=white" alt="Projet universitaire">
 </p>
 
 </td>
 </tr>
 </table>
+
+---
+
+
 
 ---
 
